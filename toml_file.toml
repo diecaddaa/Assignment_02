@@ -1,12 +1,8 @@
-length = 100 - 5000
-number_of_gens = 1 - 5000
-mutation_probability = 0.0001 - 0.001
-split_generations = [100, 400, 800]
+length = 10
+number_of_gens = 10
+mutation_probability = 0.01
+split_generations = [2, 3, 4]
 
 
 
 
-# still to add:
-# Path to the output CSV file string -
-# Path to the output FASTA file string - 
-# Random seedintegerOptional: see Reproducibility
